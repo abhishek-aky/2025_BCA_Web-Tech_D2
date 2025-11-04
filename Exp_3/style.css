@@ -1,0 +1,34 @@
+
+        /* Element Selector */
+
+th{ 
+    font-family: 'Times New Roman', Times, serif;
+    background-color:plum;
+}
+body{
+    background-color: steelblue;
+}
+
+/* Id Selector */
+#first{
+    background-color: hotpink;
+}
+#scndwala{
+    background-color: salmon;
+}
+#thrdwala{
+    background-color: springgreen;
+}
+#frwala{
+    background-color: teal;
+}
+
+/*Class Selector*/
+.tft{
+    background-color: deeppink;
+}
+
+
+*{
+
+}
