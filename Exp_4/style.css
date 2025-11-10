@@ -1,0 +1,49 @@
+div{
+    /* height: 100vh; */
+    /* width:100vw; */
+    height: 250px;
+    width:350px;
+    border: 2px solid black;
+    background-color: tomato;
+}
+
+div:hover{
+    cursor: pointer;
+    padding: 10px;
+    background-color:springgreen;
+    border: 5px dotted blueviolet;
+}
+
+
+/* .uno{
+    font-size: 25px;
+}
+.onool{
+    font-size: 10em;
+}
+
+/* .onoolol{
+    font-size: 5rem;
+} */
+.onoolol{
+    font-size: 2em;
+}
+.scnd{
+    background-color:violet;
+    border: 5px solid blue;
+    height: 400px;
+    width: 600px;
+}
+
+.scnd:active{
+    background-color: palevioletred;
+    border:5px dotted springgreen;
+    height:500px;
+    width:800px;
+}
+input{
+    background-color: chartreuse;
+}
+input:focus{
+    background-color: purple;
+}
